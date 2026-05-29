@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="card payment-box">
+
+            <div class="card-header py-4">
+                <h1 class="fw-bold mb-0">Payment form example</h1>
+            </div>
+
+            <form action="#" method="post">
+
+                <div class="card-body p-4">
+
+                    <div class="alert alert-danger fs-4" role="alert">
+                        Some fields are missing
+                    </div>
+
+                    <div class="row mt-4">
+
+                        <div class="col-md-5 mb-4">
+                            <label for="cardNumber" class="form-label fs-4">Card #</label>
+                            <input type="text" class="form-control form-control-lg" id="cardNumber" name="cardNumber"
+                                placeholder="XXXXXXXXXXXXX">
+                        </div>
+
+                        <div class="col-md-3 mb-4">
+                            <label for="cvc" class="form-label fs-4">CVC #</label>
+                            <input type="text" class="form-control form-control-lg" id="cvc" name="cvc"
+                                placeholder="0000">
+                        </div>
+
+                        <div class="col-md-4 mb-4">
+                            <label for="amount" class="form-label fs-4">Amount</label>
+                            <div class="input-group input-group-lg">
+                                <span class="fw-bold fs-4">$</span>
+                                <input type="number" class="form-control" id="amount" name="amount" placeholder="Amount">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+                            <label for="firstName" class="form-label fs-4">First Name</label>
+                            <input type="text" class="form-control form-control-lg" id="firstName" name="firstName">
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <label for="lastName" class="form-label fs-4">Last Name</label>
+                            <input type="text" class="form-control form-control-lg" id="lastName" name="lastName">
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+                            <label for="city" class="form-label fs-4">City</label>
+                            <input type="text" class="form-control form-control-lg" id="city" name="city">
+                        </div>
+
+                        <div class="col-md-3 mb-4">
+                            <label for="state" class="form-label fs-4">State</label>
+                            <select class="form-select form-select-lg" id="state" name="state" required>
+                                <option value="" selected disabled>Pick a state</option>
+                                <option value="CL">Santiago</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-3 mb-4">
+                            <label for="postalCode" class="form-label fs-4">Postal Code</label>
+                            <input type="text" class="form-control form-control-lg" id="postalCode" name="postalCode">
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+                            <label class="form-label fs-4 d-block">We accept:</label>
+
+                            <div class="card-options d-flex gap-4 align-items-center col-md-5">
+
+                                <div class="form-check m-0">
+                                    <input class="form-check-input" type="radio" name="paymentMethod" id="mastercard"
+                                        value="mastercard">
+                                    <label class="form-check-label" for="mastercard">
+                                        <i class="fa-brands fa-cc-mastercard"></i>
+                                    </label>
+                                </div>
+
+                                <div class="form-check m-0">
+                                    <input class="form-check-input" type="radio" name="paymentMethod" id="visa"
+                                        value="visa">
+                                    <label class="form-check-label" for="visa">
+                                        <i class="fa-brands fa-cc-visa"></i>
+                                    </label>
+                                </div>
+
+                                <div class="form-check m-0">
+                                    <input class="form-check-input" type="radio" name="paymentMethod" id="diners"
+                                        value="diners">
+                                    <label class="form-check-label" for="diners">
+                                        <i class="fa-brands fa-cc-diners-club"></i>
+                                    </label>
+                                </div>
+
+                                <div class="form-check m-0">
+                                    <input class="form-check-input" type="radio" name="paymentMethod" id="amer"
+                                        value="amer">
+                                    <label class="form-check-label" for="amer">
+                                        <i class="fa-brands fa-cc-amex"></i>
+                                    </label>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <label for="message" class="form-label fs-4">Message</label>
+                            <textarea class="form-control form-control-lg" id="message" name="message" rows="3"></textarea>
+                            <div class="form-text fs-5">Add any notes here.</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="card-footer text-end py-3">
+                    <button type="reset" class="btn btn-secondary btn-lg me-2">
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        Send
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
